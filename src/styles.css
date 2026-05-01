@@ -1,1 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
+html {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(198, 224, 197, 0.75) 0%, rgba(198, 224, 197, 0) 34%),
+    radial-gradient(circle at right center, rgba(225, 236, 217, 0.85) 0%, rgba(225, 236, 217, 0) 30%),
+    linear-gradient(180deg, #f7fbf5 0%, #edf5eb 52%, #e7f0e5 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
